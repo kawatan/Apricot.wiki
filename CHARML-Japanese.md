@@ -359,4 +359,4 @@ imageタグを子に持ちます。親要素はsequenceタグです。
 音声ファイルのパスを設定します。親要素はsequenceタグです。
 音声ファイルは、WAVEフォーマットです。パスは環境に依存します。Windows版7.0以上とWindowsストアアプリでサポートされているZIP形式の場合は、ディレクトリはスラッシュ("/")で表現します。
 
-![omaru](https://user-images.githubusercontent.com/246691/73124644-fa225680-3fe0-11ea-92d7-14a700ed3afe.png)
+![omaru](https://user-images.githubusercontent.com/62847426/79319177-f1d41a80-7f42-11ea-9b23-e88c05b31730.png)
